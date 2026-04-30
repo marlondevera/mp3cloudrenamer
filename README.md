@@ -2,18 +2,6 @@
 
 mp3cloudrenamer is a Python utility that identifies MP3 tracks with AcoustID and MusicBrainz, rewrites clean ID3 tags, and organizes files either in album folders or a flat output layout.
 
-## Name Ideas
-
-If you want alternatives before publishing:
-
-- mp3cloudrenamer
-- MP3ID3TrackRenamer
-- SmartMP3ID3Renamer
-- SongShelf
-- AudioSorter
-- ID3Organizer
-- TuneArrange
-
 ## Features
 
 - Audio fingerprint matching with AcoustID
@@ -147,6 +135,7 @@ Each processed file prints a metadata source label, for example:
 At the end of each run, a summary is printed:
 
 - Successful online (AcoustID + MusicBrainz)
+- Using existing ID3 fallback
 - Using filename fallback
 - Errors/skipped
 - Total processed
@@ -154,7 +143,7 @@ At the end of each run, a summary is printed:
 ## Privacy and Publishing Notes
 
 - No personal email or API key is hardcoded.
-- Users set their own API key directly in the script file.
+- Users set their own API key via environment variables.
 - `.gitignore` excludes virtualenv, OS junk files, and local music folders.
 
 ## Disclaimer
